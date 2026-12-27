@@ -1,3 +1,10 @@
+<a href="https://system-school.ru/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MimEcoSys/.github/main/profile/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/MimEcoSys/.github/main/profile/assets/logo-light.svg" alt="Мастерская инженеров-менеджеров" width="260">
+  </picture>
+</a>
+
 # Мастерская инженеров-менеджеров (МИМ)
 
 **Развивай. Созидай. Проектируй будущее.**
@@ -10,6 +17,10 @@
 - [Выбрать программу](https://system-school.ru/programs)
 - [Читать руководства](https://docs.system-school.ru/ru/)
 - [Прийти в клуб](https://systemsworld.club/)
+
+<a href="https://system-school.ru/programs">
+  <img src="https://raw.githubusercontent.com/MimEcoSys/.github/main/profile/assets/programs.svg" alt="Три направления программ: личное, рабочее и исследовательское развитие" width="560">
+</a>
 
 ## Основные репозитории
 
